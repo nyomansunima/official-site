@@ -24,6 +24,7 @@
   --color-secondary: oklch(94% 0 0);
   --color-secondary-foreground: oklch(0% 0 0);
   --color-accent: oklch(0.627306 0.233484 32.6704);
+  --color-link: var(--color-blue-700);
   --color-selection: oklch(100% 0 0);
   --color-selection-foreground: oklch(0.627306 0.233484 32.6704);
 }
@@ -60,7 +61,7 @@
 @utility prose {
   --tw-prose-headings: var(--color-foreground);
   --tw-prose-body: var(--color-foreground);
-  --tw-prose-links: var(--color-foreground);
+  --tw-prose-links: var(--color-link);
   --tw-prose-bold: var(--color-foreground);
   --tw-prose-counters: var(--color-foreground);
   --tw-prose-bullets: var(--color-foreground);

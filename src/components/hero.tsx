@@ -30,7 +30,7 @@ export function HeroSection() {
       <p className="mt-3 leading-relaxed text-pretty">
         Currently contributed at{" "}
         <a
-          className="hover:underline"
+          className="text-link hover:underline"
           href="https://balimmo.online"
           rel="noopener"
           target="_blank"
@@ -39,7 +39,7 @@ export function HeroSection() {
         </a>{" "}
         to build saas for property. Previously working at{" "}
         <a
-          className="hover:underline"
+          className="text-link hover:underline"
           href="https://www.rimlogistics.com"
           rel="noopener"
           target="_blank"
@@ -48,7 +48,7 @@ export function HeroSection() {
         </a>
         ,{" "}
         <a
-          className="hover:underline"
+          className="text-link hover:underline"
           href="https://www.withjoy.com"
           rel="noopener"
           target="_blank"
@@ -57,7 +57,7 @@ export function HeroSection() {
         </a>
         ,{" "}
         <a
-          className="hover:underline"
+          className="text-link hover:underline"
           href="https://www.procore.com"
           rel="noopener"
           target="_blank"
@@ -66,7 +66,7 @@ export function HeroSection() {
         </a>{" "}
         and{" "}
         <a
-          className="hover:underline"
+          className="text-link hover:underline"
           href="https://www.dimata.com"
           rel="noopener"
           target="_blank"

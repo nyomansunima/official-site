@@ -1,5 +1,6 @@
 import { Button as ButtonPrimitive } from "@base-ui/react/button";
-import { cx, tv, type VariantProps } from "tailwind-variants/lite";
+import type { VariantProps } from "tailwind-variants/lite";
+import { cx, tv } from "tailwind-variants/lite";
 
 const buttonVariants = tv({
   base: "flex shrink-0 cursor-pointer items-center gap-1 rounded-2xl border border-transparent text-sm leading-none font-medium tracking-tight whitespace-nowrap outline-none select-none",
