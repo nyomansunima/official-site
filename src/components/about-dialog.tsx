@@ -1,4 +1,5 @@
 import experiences from "~/data/experiences.json";
+import { Button } from "./button";
 import { Dialog, DialogContent, DialogTrigger } from "./dialog";
 
 const reversedExperiences = [...experiences].reverse();
@@ -112,13 +113,20 @@ export function AboutDialog() {
     <Dialog>
       <DialogTrigger
         render={
-          <button
-            className="hover:text-foreground cursor-pointer leading-relaxed text-pretty transition-all duration-300 outline-none hover:underline focus:ring-0 focus:outline-none"
-            data-cuelume-hover="press"
-            type="button"
-          >
-            Read everything about me.
-          </button>
+          <Button data-cuelume-hover="press" size="icon" variant="secondary">
+            <svg
+              className="icon icon-tabler icons-tabler-filled icon-tabler-folder"
+              fill="currentColor"
+              height={16}
+              viewBox="0 0 24 24"
+              width={16}
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path d="M0 0h24v24H0z" fill="none" stroke="none" />
+              <path d="M9 3a1 1 0 0 1 .608 .206l.1 .087l2.706 2.707h6.586a3 3 0 0 1 2.995 2.824l.005 .176v8a3 3 0 0 1 -2.824 2.995l-.176 .005h-14a3 3 0 0 1 -2.995 -2.824l-.005 -.176v-11a3 3 0 0 1 2.824 -2.995l.176 -.005h4z" />
+            </svg>
+            <span className="sr-only">Read everything about me</span>
+          </Button>
         }
       />
       <DialogContent>
